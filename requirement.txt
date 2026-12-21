@@ -1,6 +1,6 @@
 streamlit
-pandas
 numpy
+pandas
 plotly
 joblib
 scikit-learn
