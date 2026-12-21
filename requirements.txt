@@ -5,4 +5,4 @@ plotly
 joblib
 scikit-learn
 
-#pip install -r requirement.txt
+#pip install -r requirements.txt
